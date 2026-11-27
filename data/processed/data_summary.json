@@ -1,0 +1,54 @@
+{
+  "source": "Alibaba PAI GPU cluster trace v2020 (cluster-trace-gpu-v2020)",
+  "url": "https://github.com/alibaba/clusterdata/tree/master/cluster-trace-gpu-v2020",
+  "paper": "Weng et al., MLaaS in the Wild, NSDI'22",
+  "checksums_ok": {
+    "pai_job_table.tar.gz": true,
+    "pai_task_table.tar.gz": true,
+    "pai_job_table.csv": true,
+    "pai_task_table.csv": true
+  },
+  "funnel": {
+    "jobs_raw": 1055501,
+    "tasks_raw": 1261050,
+    "jobs_with_tasks": 1055501,
+    "job_status_terminated": 732355,
+    "all_tasks_terminated": 732355,
+    "gpu_jobs": 714903,
+    "valid_time_single_gputype": 713721,
+    "final_jobs": 713721
+  },
+  "by_gpu_type": {
+    "MISC": {
+      "n_jobs": 455873,
+      "median_duration_s": 818.0,
+      "mean_gpus": 2.0463,
+      "multi_gpu_frac": 0.1706
+    },
+    "P100": {
+      "n_jobs": 48813,
+      "median_duration_s": 1677.0,
+      "mean_gpus": 6.2481,
+      "multi_gpu_frac": 0.2985
+    },
+    "T4": {
+      "n_jobs": 183367,
+      "median_duration_s": 337.0,
+      "mean_gpus": 2.4098,
+      "multi_gpu_frac": 0.3062
+    },
+    "V100": {
+      "n_jobs": 16628,
+      "median_duration_s": 2511.0,
+      "mean_gpus": 5.2129,
+      "multi_gpu_frac": 0.5121
+    },
+    "V100M32": {
+      "n_jobs": 9040,
+      "median_duration_s": 2713.0,
+      "mean_gpus": 5.6355,
+      "multi_gpu_frac": 0.277
+    }
+  },
+  "trace_days": 68
+}

@@ -1,0 +1,31 @@
+{'n': 25, 'instance': 'scale_V100_n25_d26', 'method': 'GA', 'decode_us': 2.0505333335070945, 'runtime_s_median': 0.09792370000104711, 'runtime_s_min': 0.09129079999911482}
+{'n': 25, 'instance': 'scale_V100_n25_d26', 'method': 'SA', 'decode_us': 2.0505333335070945, 'runtime_s_median': 0.047986699999455595, 'runtime_s_min': 0.04785029999948165}
+{'n': 25, 'instance': 'scale_V100_n25_d26', 'method': 'RS', 'decode_us': 2.0505333335070945, 'runtime_s_median': 0.07947199999944132, 'runtime_s_min': 0.07847059999949124}
+{'n': 50, 'instance': 'scale_V100_n50_d26', 'method': 'GA', 'decode_us': 5.57683333317982, 'runtime_s_median': 0.21316250000018044, 'runtime_s_min': 0.2104588000001968}
+{'n': 50, 'instance': 'scale_V100_n50_d26', 'method': 'SA', 'decode_us': 5.57683333317982, 'runtime_s_median': 0.13411850000011327, 'runtime_s_min': 0.13314509999872826}
+{'n': 50, 'instance': 'scale_V100_n50_d26', 'method': 'RS', 'decode_us': 5.57683333317982, 'runtime_s_median': 0.21977700000024925, 'runtime_s_min': 0.21679070000027423}
+{'n': 100, 'instance': 'scale_V100_n100_d26', 'method': 'GA', 'decode_us': 14.132966666996557, 'runtime_s_median': 0.5349346999992122, 'runtime_s_min': 0.5156422999989445}
+{'n': 100, 'instance': 'scale_V100_n100_d26', 'method': 'SA', 'decode_us': 14.132966666996557, 'runtime_s_median': 0.38438379999934114, 'runtime_s_min': 0.38375359999918146}
+{'n': 100, 'instance': 'scale_V100_n100_d26', 'method': 'RS', 'decode_us': 14.132966666996557, 'runtime_s_median': 0.569102200000998, 'runtime_s_min': 0.5647023000001354}
+{'n': 200, 'instance': 'scale_V100_n200_d26', 'method': 'GA', 'decode_us': 49.11333333438961, 'runtime_s_median': 1.5722294000006514, 'runtime_s_min': 1.5506043000004865}
+{'n': 200, 'instance': 'scale_V100_n200_d26', 'method': 'SA', 'decode_us': 49.11333333438961, 'runtime_s_median': 1.3300681999990047, 'runtime_s_min': 1.3147513000003528}
+{'n': 200, 'instance': 'scale_V100_n200_d26', 'method': 'RS', 'decode_us': 49.11333333438961, 'runtime_s_median': 1.5644173000000592, 'runtime_s_min': 1.5640604000000167}
+{'n': 400, 'instance': 'scale_V100_n400_d26', 'method': 'GA', 'decode_us': 211.8244999989353, 'runtime_s_median': 4.647947800000111, 'runtime_s_min': 4.631647599999269}
+{'n': 400, 'instance': 'scale_V100_n400_d26', 'method': 'SA', 'decode_us': 211.8244999989353, 'runtime_s_median': 4.496214799999507, 'runtime_s_min': 4.432709300001079}
+{'n': 400, 'instance': 'scale_V100_n400_d26', 'method': 'RS', 'decode_us': 211.8244999989353, 'runtime_s_median': 4.594310899999982, 'runtime_s_min': 4.587166100000104}
+      n             instance method   decode_us  runtime_s_median  runtime_s_min
+0    25   scale_V100_n25_d26     GA    2.050533          0.097924       0.091291
+1    25   scale_V100_n25_d26     SA    2.050533          0.047987       0.047850
+2    25   scale_V100_n25_d26     RS    2.050533          0.079472       0.078471
+3    50   scale_V100_n50_d26     GA    5.576833          0.213163       0.210459
+4    50   scale_V100_n50_d26     SA    5.576833          0.134119       0.133145
+5    50   scale_V100_n50_d26     RS    5.576833          0.219777       0.216791
+6   100  scale_V100_n100_d26     GA   14.132967          0.534935       0.515642
+7   100  scale_V100_n100_d26     SA   14.132967          0.384384       0.383754
+8   100  scale_V100_n100_d26     RS   14.132967          0.569102       0.564702
+9   200  scale_V100_n200_d26     GA   49.113333          1.572229       1.550604
+10  200  scale_V100_n200_d26     SA   49.113333          1.330068       1.314751
+11  200  scale_V100_n200_d26     RS   49.113333          1.564417       1.564060
+12  400  scale_V100_n400_d26     GA  211.824500          4.647948       4.631648
+13  400  scale_V100_n400_d26     SA  211.824500          4.496215       4.432709
+14  400  scale_V100_n400_d26     RS  211.824500          4.594311       4.587166

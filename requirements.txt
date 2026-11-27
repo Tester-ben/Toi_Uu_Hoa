@@ -1,0 +1,12 @@
+# Python 3.12 (đã kiểm tra trên Windows 11, CPU Intel i5-12400F 6 lõi / 12 luồng, RAM 16 GB)
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+matplotlib==3.11.2
+numba==0.68.1
+llvmlite==0.50.0
+ortools==9.15.6755
+streamlit==1.67.0
+# chỉ dùng để xuất/kiểm tra báo cáo & slide
+python-pptx==1.0.2
+pymupdf==2.1

@@ -1,0 +1,4 @@
+method,ti_le_dat_5pct_best,evals_dat_5pct_best_trung_vi,evals_bang_RS_20k_trung_vi,evals_on_dinh_1pct_trung_vi
+GA,0.675,2400.0,900.0,8850.0
+RS,0.26,1350.0,8800.0,6800.0
+SA,0.835,2200.0,400.0,5050.0

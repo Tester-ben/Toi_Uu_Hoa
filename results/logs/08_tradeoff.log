@@ -1,0 +1,101 @@
+Instance trade-off: ['test_V100_n100_d25', 'test_V100_n100_d49', 'test_V100_n100_d51']
+  [tradeoff-minmax] 1/3  (3s)
+  [tradeoff-minmax] 2/3  (3s)
+  [tradeoff-minmax] 3/3  (3s)
+W*_max (giờ): {'test_V100_n100_d25': 5.817, 'test_V100_n100_d49': 9.807, 'test_V100_n100_d51': 6.236}
+  [tradeoff-GA] 11/222  (3s)
+  [tradeoff-GA] 22/222  (4s)
+  [tradeoff-GA] 33/222  (6s)
+  [tradeoff-GA] 44/222  (7s)
+  [tradeoff-GA] 55/222  (9s)
+  [tradeoff-GA] 66/222  (11s)
+  [tradeoff-GA] 77/222  (12s)
+  [tradeoff-GA] 88/222  (13s)
+  [tradeoff-GA] 99/222  (15s)
+  [tradeoff-GA] 110/222  (17s)
+  [tradeoff-GA] 121/222  (19s)
+  [tradeoff-GA] 132/222  (21s)
+  [tradeoff-GA] 143/222  (22s)
+  [tradeoff-GA] 154/222  (23s)
+  [tradeoff-GA] 165/222  (25s)
+  [tradeoff-GA] 176/222  (26s)
+  [tradeoff-GA] 187/222  (27s)
+  [tradeoff-GA] 198/222  (29s)
+  [tradeoff-GA] 209/222  (30s)
+  [tradeoff-GA] 220/222  (31s)
+  [tradeoff-GA] 222/222  (31s)
+  [tradeoff-CPSAT] 1/18  (30s)
+  [tradeoff-CPSAT] 2/18  (60s)
+  [tradeoff-CPSAT] 3/18  (91s)
+  [tradeoff-CPSAT] 4/18  (121s)
+  [tradeoff-CPSAT] 5/18  (155s)
+  [tradeoff-CPSAT] 6/18  (185s)
+  [tradeoff-CPSAT] 7/18  (215s)
+  [tradeoff-CPSAT] 8/18  (246s)
+  [tradeoff-CPSAT] 9/18  (276s)
+  [tradeoff-CPSAT] 10/18  (306s)
+  [tradeoff-CPSAT] 11/18  (336s)
+  [tradeoff-CPSAT] 12/18  (366s)
+  [tradeoff-CPSAT] 13/18  (396s)
+  [tradeoff-CPSAT] 14/18  (426s)
+  [tradeoff-CPSAT] 15/18  (457s)
+  [tradeoff-CPSAT] 16/18  (487s)
+  [tradeoff-CPSAT] 17/18  (517s)
+  [tradeoff-CPSAT] 18/18  (547s)
+                                        avg_wait_h  max_wait_h
+instance           method     eps_frac                        
+test_V100_n100_d25 CPSAT      0.0            0.568       5.817
+                              0.2            0.313       8.705
+                              0.4            0.316       7.254
+                              0.6            0.333       7.208
+                              0.8            0.314       8.705
+                              1.0            0.313       8.705
+                              NaN            1.092       5.817
+                   FIFO       NaN            1.552      11.068
+                   GA         0.0            0.469       6.769
+                              0.2            0.325       8.135
+                              0.4            0.331       8.452
+                              0.6            0.339       8.264
+                              0.8            0.343       8.305
+                              1.0            0.327       7.812
+                              NaN            0.325       7.964
+                   SAF        NaN            0.963      34.809
+                   SAF-online NaN            0.764       9.077
+                   SJF        NaN            1.573      31.536
+test_V100_n100_d49 CPSAT      0.0            0.713       9.807
+                              0.2            0.173      11.302
+                              0.4            0.165      11.804
+                              0.6            0.160      12.912
+                              0.8            0.160      12.912
+                              1.0            0.160      12.912
+                              NaN            1.633       9.807
+                   FIFO       NaN            0.167      15.119
+                   GA         0.0            0.173      11.290
+                              0.2            0.173      11.302
+                              0.4            0.165      11.804
+                              0.6            0.160      12.912
+                              0.8            0.160      12.912
+                              1.0            0.160      12.912
+                              NaN            0.160      12.912
+                   SAF        NaN            0.198      17.438
+                   SAF-online NaN            0.166      15.119
+                   SJF        NaN            0.165      11.804
+test_V100_n100_d51 CPSAT      0.0            0.573       6.236
+                              0.2            0.454       6.690
+                              0.4            0.452       7.098
+                              0.6            0.334       7.596
+                              0.8            0.304       8.135
+                              1.0            0.300       8.395
+                              NaN            1.439       6.236
+                   FIFO       NaN            1.924       6.236
+                   GA         0.0            0.482       6.480
+                              0.2            0.482       6.501
+                              0.4            0.414       7.194
+                              0.6            0.346       7.596
+                              0.8            0.353       7.908
+                              1.0            0.318       8.293
+                              NaN            0.308       9.671
+                   SAF        NaN            0.459       8.616
+                   SAF-online NaN            0.411       7.974
+                   SJF        NaN            0.835       7.755
+Xong.

@@ -1,0 +1,19 @@
+# Môi trường Python (tạo lại: py -3.12 -m venv .venv rồi pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Thư viện Node (cài lại bằng npm install trong report/ và slides/)
+node_modules/
+
+# Dữ liệu gốc Alibaba ~93 MB (tải lại bằng scripts/00_download_data.py, có kiểm tra SHA-256)
+data/raw/
+
+# File khóa tạm của Word/PowerPoint và file rác của Windows
+~$*
+Thumbs.db
+desktop.ini
+
+# Cấu hình cục bộ của trình soạn thảo / công cụ
+.vscode/
+.streamlit/secrets.toml

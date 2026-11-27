@@ -1,0 +1,11 @@
+{
+  "GA": {
+    "pop_size": 100,
+    "pm": 0.3
+  },
+  "SA": {
+    "T0": 0.01,
+    "insertion_frac": 0.5
+  },
+  "_selected_on": "split=tune (ngày 6-20), tiêu chí = mean(chờ TB / chờ TB của SAF)"
+}

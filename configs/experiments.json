@@ -1,0 +1,25 @@
+{
+  "_comment": "Cấu hình thực nghiệm dùng chung. budget = số lần đánh giá hàm mục tiêu (giải mã SGS) cho MỌI metaheuristic.",
+  "budget": 20000,
+  "log_every": 100,
+  "workers": 6,
+  "tuning": {
+    "seeds": 5,
+    "ga_pop_size": [20, 50, 100],
+    "ga_pm": [0.1, 0.3, 0.6],
+    "sa_T0": [0.002, 0.01, 0.05, 0.2],
+    "sa_insertion_frac": [0.5, 0.9]
+  },
+  "main": {
+    "seeds": 20,
+    "cpsat_time_limit": 60,
+    "cpsat_workers": 8
+  },
+  "scalability": {"seeds": 10, "cpsat_time_limit": 60, "cpsat_workers": 8, "cpsat_long_time_limit": 300, "cpsat_long_max_n": 50},
+  "generalization": {"seeds": 10, "cpsat_time_limit": 30, "cpsat_workers": 8},
+  "robustness": {"seeds": 10, "sigmas": [0.0, 0.3, 0.6, 1.0], "kappas": [0.3, 0.4, 0.5, 0.7, 0.9]},
+  "ablation": {"seeds": 10},
+  "budget_sensitivity": {"seeds": 10, "budgets": [2500, 5000, 10000, 20000, 40000]},
+  "tradeoff": {"seeds": 10, "mu": 20.0, "eps_fracs": [1.0, 0.8, 0.6, 0.4, 0.2, 0.0], "cpsat_time_limit": 30, "n_instances": 3,
+               "_eps": "eps = W*_max + frac * (W_max(SAF) - W*_max); W*_max = chờ-max tối thiểu (CP-SAT min-max)"}
+}

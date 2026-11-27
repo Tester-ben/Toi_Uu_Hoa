@@ -1,0 +1,39 @@
+Baseline online: 1185 lần chạy
+  [online] 59/1185  (0s)
+  [online] 118/1185  (0s)
+  [online] 177/1185  (0s)
+  [online] 236/1185  (0s)
+  [online] 295/1185  (0s)
+  [online] 354/1185  (0s)
+  [online] 413/1185  (0s)
+  [online] 472/1185  (0s)
+  [online] 531/1185  (0s)
+  [online] 590/1185  (0s)
+  [online] 649/1185  (0s)
+  [online] 708/1185  (1s)
+  [online] 767/1185  (1s)
+  [online] 826/1185  (1s)
+  [online] 885/1185  (1s)
+  [online] 944/1185  (1s)
+  [online] 1003/1185  (1s)
+  [online] 1062/1185  (1s)
+  [online] 1121/1185  (1s)
+  [online] 1180/1185  (1s)
+  [online] 1185/1185  (1s)
+exp       method     
+capacity  FIFO-online    0.6922
+          SAF-online     0.4635
+          SJF-online     0.4633
+gen       FIFO-online    0.1811
+          SAF-online     0.1178
+          SJF-online     0.1147
+main      FIFO-online    0.4784
+          SAF-online     0.3372
+          SJF-online     0.3406
+noise     FIFO-online    0.4784
+          SAF-online     0.3461
+          SJF-online     0.3484
+scale     FIFO-online    0.9440
+          SAF-online     0.6593
+          SJF-online     0.6555
+Xong.

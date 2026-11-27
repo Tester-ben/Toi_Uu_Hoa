@@ -1,0 +1,14 @@
+  [scale-cpsat-long] 1/6  (0s)
+  [scale-cpsat-long] 2/6  (2s)
+  [scale-cpsat-long] 3/6  (302s)
+  [scale-cpsat-long] 4/6  (603s)
+  [scale-cpsat-long] 5/6  (904s)
+  [scale-cpsat-long] 6/6  (1204s)
+             instance cp_status  avg_wait_h  cp_bound_wait_h   runtime_s
+0  scale_V100_n25_d26   OPTIMAL    0.425811         0.425811    0.014231
+1  scale_V100_n25_d44   OPTIMAL    0.135522         0.135522    1.500516
+2  scale_V100_n25_d51  FEASIBLE    0.352478         0.164311  300.579243
+3  scale_V100_n50_d26  FEASIBLE    0.508028         0.182250  300.701939
+4  scale_V100_n50_d44  FEASIBLE    0.107694         0.008606  300.780529
+5  scale_V100_n50_d51  FEASIBLE    0.302844         0.139767  300.739655
+Xong.

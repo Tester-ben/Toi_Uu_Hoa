@@ -1,0 +1,7 @@
+Bước lọc,Số job,Tỉ lệ còn lại (%)
+Job thô trong pai_job_table,1055501,100.0
+Job trạng thái Terminated (hoàn thành),732355,69.4
+…và mọi task đều Terminated,732355,69.4
+…và có yêu cầu GPU > 0,714903,67.7
+"…thời gian hợp lệ, 1 loại GPU",713721,67.6
+Job sạch dùng để sinh instance,713721,67.6
